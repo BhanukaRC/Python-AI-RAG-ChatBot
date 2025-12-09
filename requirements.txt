@@ -1,0 +1,46 @@
+# Core dependencies - updated for LangGraph compatibility
+# Let pip resolve compatible versions (Python 3.13 compatible)
+langchain>=0.3.18,<1.0.0
+langchain-community>=0.3.18,<1.0.0
+langchain-openai>=0.2.0,<1.0.0
+langchain-groq>=0.3.0,<1.0.0
+langchain-chroma>=0.2.0,<1.0.0
+langchain-core>=0.3.0,<1.0.0
+langchain-text-splitters>=0.3.0,<1.0.0
+
+# LangGraph for graph-based workflow
+langgraph>=0.2.0,<1.0.0
+langgraph-checkpoint>=2.0.0,<3.0.0
+
+# Vector database (using newer version for Python 3.9 compatibility)
+chromadb>=0.5.0
+
+# PDF processing
+pypdf>=4.0.0,<5.0.0
+
+# Web framework
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+websockets>=11.0,<13.0
+python-multipart>=0.0.5,<0.1.0
+jinja2>=3.1.0,<3.2.0
+
+# Utilities
+python-dotenv>=1.0.0,<2.0.0
+pydantic>=2.5.0,<3.0.0
+pydantic-settings>=2.1.0,<3.0.0
+
+# Translation (optional)
+googletrans>=4.0.0rc1
+
+# OpenAI for moderation
+openai>=1.40.0,<3.0.0
+
+# HuggingFace embeddings (fallback - automatically used if no OpenAI key)
+# Required for vector embeddings when OpenAI is not available
+sentence-transformers>=2.0.0
+langchain-huggingface>=0.0.1
+
+# Utilities
+aiofiles>=23.0.0,<24.0.0
+
