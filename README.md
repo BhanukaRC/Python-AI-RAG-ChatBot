@@ -7,7 +7,7 @@ Python twin of the original Node.js LangGraph project: same Pathfinder-focused r
 - REST + WS APIs for external integrations
 - Simplified HuggingFace fallback when no OpenAI key is present
 
-> Original Node implementation lives here: [github.com/BhanukaRC/AI_TASK](https://github.com/BhanukaRC/AI_TASK). This Python version was rapidly developed in Cursor using that repo as the blueprint so both stay aligned conceptually even though the stacks differ.
+> Original Node implementation lives here: [Node-AI-RAG-POC](https://github.com/BhanukaRC/Node-AI-RAG-POC). This Python version was rapidly developed in Cursor using that repo as the blueprint so both stay aligned conceptually even though the stacks differ.
 
 ## Features
 
